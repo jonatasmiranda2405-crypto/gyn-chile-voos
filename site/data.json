@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T10:53:51+00:00",
+  "updated": "2026-12-03T15:04:21+00:00",
   "message": "",
   "routes": {
     "GYN": {
@@ -8,14 +8,19 @@
       "offers": [
         {
           "airline": "LATAM",
-          "flights": "LA 3545 LA 8022 LA 476",
+          "flights": "LA 3545 LA 709",
           "dep": "2026-12-11 19:55",
-          "arr": "2026-12-12 21:51",
-          "stops": 2,
-          "via": "GRU, EZE",
-          "duration_min": 1556,
-          "price": 1759,
-          "sellers": []
+          "arr": "2026-12-12 11:20",
+          "stops": 1,
+          "via": "GRU",
+          "duration_min": 925,
+          "price": 1998,
+          "sellers": [
+            {
+              "seller": "LATAM",
+              "price": 1998
+            }
+          ]
         },
         {
           "airline": "LATAM",
@@ -25,47 +30,11 @@
           "stops": 1,
           "via": "GRU",
           "duration_min": 490,
-          "price": 1829,
+          "price": 2367,
           "sellers": [
             {
               "seller": "LATAM",
-              "price": 1829
-            },
-            {
-              "seller": "Zupper",
-              "price": 1861
-            },
-            {
-              "seller": "Booking.com",
-              "price": 1880
-            },
-            {
-              "seller": "Trip.com",
-              "price": 1898
-            },
-            {
-              "seller": "Gotogate",
-              "price": 1921
-            },
-            {
-              "seller": "Mytrip",
-              "price": 1921
-            },
-            {
-              "seller": "Flightnetwork",
-              "price": 1921
-            },
-            {
-              "seller": "Decolar",
-              "price": 1967
-            },
-            {
-              "seller": "ViajaNet",
-              "price": 1967
-            },
-            {
-              "seller": "Kiwi.com",
-              "price": 2901
+              "price": 2367
             }
           ]
         }
@@ -78,23 +47,23 @@
       "offers": [
         {
           "airline": "LATAM",
-          "flights": "LA 3780 LA 786",
-          "dep": "2026-12-11 21:45",
-          "arr": "2026-12-12 15:40",
-          "stops": 1,
-          "via": "GIG",
-          "duration_min": 1075,
-          "price": 1630
-        },
-        {
-          "airline": "LATAM",
           "flights": "LA 3384 LA 709",
           "dep": "2026-12-11 20:45",
           "arr": "2026-12-12 11:20",
           "stops": 1,
           "via": "VCP",
           "duration_min": 875,
-          "price": 1635
+          "price": 1641
+        },
+        {
+          "airline": "LATAM",
+          "flights": "LA 3780 LA 786",
+          "dep": "2026-12-11 21:45",
+          "arr": "2026-12-12 15:40",
+          "stops": 1,
+          "via": "GIG",
+          "duration_min": 1075,
+          "price": 1798
         },
         {
           "airline": "Gol + Turkish Airlines",
@@ -104,7 +73,17 @@
           "stops": 1,
           "via": "GRU",
           "duration_min": 745,
-          "price": 1891
+          "price": 1898
+        },
+        {
+          "airline": "LATAM",
+          "flights": "LA 3978 LA 3881 LA 742",
+          "dep": "2026-12-11 21:55",
+          "arr": "2026-12-12 14:55",
+          "stops": 2,
+          "via": "AJU, GRU",
+          "duration_min": 1020,
+          "price": 2055
         }
       ],
       "google_flights_url": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQlNCcgcIARIDU0NMQAFIAXABmAEC&tfu=EgIIAQ"
@@ -953,6 +932,13 @@
       "after": "19:30",
       "GYN": 1759,
       "BSB": 1630
+    },
+    {
+      "when": "2026-12-03T15:04:21+00:00",
+      "date": "2026-12-11",
+      "after": "19:30",
+      "GYN": 1998,
+      "BSB": 1641
     }
   ],
   "query": {
