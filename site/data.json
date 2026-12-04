@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:04:21+00:00",
+  "updated": "2026-12-04T13:26:24+00:00",
   "message": "",
   "routes": {
     "GYN": {
@@ -14,11 +14,11 @@
           "stops": 1,
           "via": "GRU",
           "duration_min": 925,
-          "price": 1998,
+          "price": 2003,
           "sellers": [
             {
               "seller": "LATAM",
-              "price": 1998
+              "price": 2003
             }
           ]
         },
@@ -30,11 +30,11 @@
           "stops": 1,
           "via": "GRU",
           "duration_min": 490,
-          "price": 2367,
+          "price": 2788,
           "sellers": [
             {
               "seller": "LATAM",
-              "price": 2367
+              "price": 2889
             }
           ]
         }
@@ -53,7 +53,7 @@
           "stops": 1,
           "via": "VCP",
           "duration_min": 875,
-          "price": 1641
+          "price": 1645
         },
         {
           "airline": "LATAM",
@@ -63,7 +63,7 @@
           "stops": 1,
           "via": "GIG",
           "duration_min": 1075,
-          "price": 1798
+          "price": 1803
         },
         {
           "airline": "Gol + Turkish Airlines",
@@ -73,7 +73,7 @@
           "stops": 1,
           "via": "GRU",
           "duration_min": 745,
-          "price": 1898
+          "price": 1903
         },
         {
           "airline": "LATAM",
@@ -83,7 +83,7 @@
           "stops": 2,
           "via": "AJU, GRU",
           "duration_min": 1020,
-          "price": 2055
+          "price": 2486
         }
       ],
       "google_flights_url": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQlNCcgcIARIDU0NMQAFIAXABmAEC&tfu=EgIIAQ"
@@ -939,6 +939,13 @@
       "after": "19:30",
       "GYN": 1998,
       "BSB": 1641
+    },
+    {
+      "when": "2026-12-04T13:26:24+00:00",
+      "date": "2026-12-11",
+      "after": "19:30",
+      "GYN": 2003,
+      "BSB": 1645
     }
   ],
   "query": {
