@@ -4,7 +4,7 @@
   "routes": {
     "GYN": {
       "status": "ok",
-      "message": "",
+      "message": "Falha na última busca: Google Flights hasn't returned any results for this query.",
       "offers": [
         {
           "airline": "LATAM",
@@ -43,7 +43,7 @@
     },
     "BSB": {
       "status": "ok",
-      "message": "",
+      "message": "Falha na última busca: Google Flights hasn't returned any results for this query.",
       "offers": [
         {
           "airline": "LATAM",
