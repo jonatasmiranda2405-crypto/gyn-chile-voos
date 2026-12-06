@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T20:29:27+00:00",
+  "updated": "2026-12-06T20:30:55+00:00",
   "message": "",
   "routes": {
     "GYN": {
       "status": "ok",
-      "message": "Falha na última busca: Google Flights hasn't returned any results for this query.",
+      "message": "",
       "offers": [
         {
           "airline": "LATAM",
@@ -34,7 +34,7 @@
           "sellers": [
             {
               "seller": "LATAM",
-              "price": 2830
+              "price": 2744
             }
           ]
         }
@@ -43,7 +43,7 @@
     },
     "BSB": {
       "status": "ok",
-      "message": "Falha na última busca: Google Flights hasn't returned any results for this query.",
+      "message": "",
       "offers": [
         {
           "airline": "LATAM",
@@ -956,6 +956,13 @@
     },
     {
       "when": "2026-12-05T20:29:27+00:00",
+      "date": "2026-12-11",
+      "after": "19:30",
+      "GYN": 2033,
+      "BSB": 1829
+    },
+    {
+      "when": "2026-12-06T20:30:55+00:00",
       "date": "2026-12-11",
       "after": "19:30",
       "GYN": 2033,
