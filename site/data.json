@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:11:40+00:00",
+  "updated": "2026-12-08T01:59:51+00:00",
   "message": "",
   "routes": {
     "GYN": {
@@ -8,35 +8,14 @@
       "offers": [
         {
           "airline": "LATAM",
-          "flights": "LA 3545 LA 709",
+          "flights": "LA 3545 LA 744",
           "dep": "2026-12-11 19:55",
-          "arr": "2026-12-12 11:20",
+          "arr": "2026-12-12 17:45",
           "stops": 1,
           "via": "GRU",
-          "duration_min": 925,
-          "price": 2033,
-          "sellers": [
-            {
-              "seller": "LATAM",
-              "price": 2033
-            }
-          ]
-        },
-        {
-          "airline": "LATAM",
-          "flights": "LA 3545 LA 763",
-          "dep": "2026-12-11 19:55",
-          "arr": "2026-12-12 04:05",
-          "stops": 1,
-          "via": "GRU",
-          "duration_min": 490,
-          "price": 2830,
-          "sellers": [
-            {
-              "seller": "LATAM",
-              "price": 2784
-            }
-          ]
+          "duration_min": 1310,
+          "price": 1605,
+          "sellers": []
         }
       ],
       "google_flights_url": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1lOcgcIARIDU0NMQAFIAXABmAEC&tfu=EgIIAQ"
@@ -56,16 +35,6 @@
           "price": 1829
         },
         {
-          "airline": "LATAM",
-          "flights": "LA 3384 LA 709",
-          "dep": "2026-12-11 20:45",
-          "arr": "2026-12-12 11:20",
-          "stops": 1,
-          "via": "VCP",
-          "duration_min": 875,
-          "price": 1834
-        },
-        {
           "airline": "Gol + Turkish Airlines",
           "flights": "G3 1459 TK 215",
           "dep": "2026-12-11 21:35",
@@ -77,13 +46,13 @@
         },
         {
           "airline": "LATAM",
-          "flights": "LA 3978 LA 3881 LA 742",
-          "dep": "2026-12-11 21:55",
-          "arr": "2026-12-12 14:55",
-          "stops": 2,
-          "via": "AJU, GRU",
-          "duration_min": 1020,
-          "price": 2523
+          "flights": "LA 3384 LA 709",
+          "dep": "2026-12-11 20:45",
+          "arr": "2026-12-12 11:20",
+          "stops": 1,
+          "via": "VCP",
+          "duration_min": 875,
+          "price": 2017
         }
       ],
       "google_flights_url": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQlNCcgcIARIDU0NMQAFIAXABmAEC&tfu=EgIIAQ"
@@ -973,6 +942,13 @@
       "date": "2026-12-11",
       "after": "19:30",
       "GYN": 2033,
+      "BSB": 1829
+    },
+    {
+      "when": "2026-12-08T01:59:51+00:00",
+      "date": "2026-12-11",
+      "after": "19:30",
+      "GYN": 1605,
       "BSB": 1829
     }
   ],
