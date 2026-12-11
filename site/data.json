@@ -1,63 +1,35 @@
 {
-  "updated": "2026-12-10T03:01:42+00:00",
+  "updated": "2026-12-11T05:52:56+00:00",
   "message": "",
   "routes": {
     "GYN": {
       "status": "ok",
-      "message": "Falha na última busca: Google Flights hasn't returned any results for this query.",
+      "message": "",
       "offers": [
         {
           "airline": "LATAM",
-          "flights": "LA 3545 LA 753",
+          "flights": "LA 3545 LA 3416 LA 741",
           "dep": "2026-12-11 19:55",
-          "arr": "2026-12-12 23:40",
-          "stops": 1,
-          "via": "GRU",
-          "duration_min": 1665,
-          "price": 1626,
+          "arr": "2026-12-12 20:55",
+          "stops": 2,
+          "via": "GRU, POA",
+          "duration_min": 1500,
+          "price": 2119,
           "sellers": []
         },
         {
           "airline": "LATAM",
-          "flights": "LA 3545 LA 744",
+          "flights": "LA 3545 LA 763",
           "dep": "2026-12-11 19:55",
-          "arr": "2026-12-12 17:45",
+          "arr": "2026-12-12 04:05",
           "stops": 1,
           "via": "GRU",
-          "duration_min": 1310,
-          "price": 1747,
+          "duration_min": 490,
+          "price": 2425,
           "sellers": [
             {
-              "seller": "Booking.com",
-              "price": 1743
-            },
-            {
-              "seller": "Decolar",
-              "price": 1774
-            },
-            {
-              "seller": "ViajaNet",
-              "price": 1774
-            },
-            {
-              "seller": "Zupper",
-              "price": 1779
-            },
-            {
-              "seller": "Mytrip",
-              "price": 1780
-            },
-            {
-              "seller": "Gotogate",
-              "price": 1780
-            },
-            {
-              "seller": "Flightnetwork",
-              "price": 1780
-            },
-            {
-              "seller": "Trip.com",
-              "price": 1971
+              "seller": "LATAM",
+              "price": 2425
             }
           ]
         }
@@ -76,7 +48,7 @@
           "stops": 1,
           "via": "GRU",
           "duration_min": 745,
-          "price": 1929
+          "price": 1944
         },
         {
           "airline": "LATAM",
@@ -86,17 +58,17 @@
           "stops": 1,
           "via": "GIG",
           "duration_min": 1075,
-          "price": 2038
+          "price": 2025
         },
         {
           "airline": "LATAM",
-          "flights": "LA 3384 LA 709",
+          "flights": "LA 3384 LA 742",
           "dep": "2026-12-11 20:45",
-          "arr": "2026-12-12 11:20",
+          "arr": "2026-12-12 14:55",
           "stops": 1,
           "via": "VCP",
-          "duration_min": 875,
-          "price": 2043
+          "duration_min": 1090,
+          "price": 2030
         }
       ],
       "google_flights_url": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQlNCcgcIARIDU0NMQAFIAXABmAEC&tfu=EgIIAQ"
@@ -1015,6 +987,13 @@
       "after": "19:30",
       "GYN": null,
       "BSB": 1929
+    },
+    {
+      "when": "2026-12-11T05:52:56+00:00",
+      "date": "2026-12-11",
+      "after": "19:30",
+      "GYN": 2119,
+      "BSB": 1944
     }
   ],
   "query": {
